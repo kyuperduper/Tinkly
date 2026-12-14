@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Tinkly · 처음 만드는 전자공작</title>
+<meta name="description" content="초보자와 어린이를 위한 전자 부품 조립 도우미. 브레드보드에 LED, 버튼, 센서를 꽂는 법을 한 단계씩 그림으로 알려줘요." />
+<meta name="theme-color" content="#FAF8F5" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="default" />
+<meta name="apple-mobile-web-app-title" content="Tinkly" />
+<link rel="manifest" href="./manifest.webmanifest" />
+<link rel="icon" type="image/svg+xml" href="./icons/icon.svg" />
+<link rel="apple-touch-icon" href="./icons/icon-192.png" />
+<link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+<a class="skip-link" href="#view">본문으로 바로 가기</a>
+<div id="app">
+  <header class="topbar">
+    <a class="brand" href="#/home" aria-label="Tinkly 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" width="30" height="30">
+          <rect x="2" y="2" width="28" height="28" rx="9" fill="#F26B3A"/>
+          <circle cx="11" cy="12" r="3.4" fill="#FDF3E7"/>
+          <circle cx="21" cy="12" r="3.4" fill="#FDF3E7"/>
+          <path d="M10 21c1.6 2.4 3.6 3.4 6 3.4s4.4-1 6-3.4" stroke="#FDF3E7" stroke-width="2.8" fill="none" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="brand-text"><b>Tinkly</b><small>처음 만드는 전자공작</small></span>
+    </a>
+    <nav class="nav-desktop" aria-label="주요 메뉴">
+      <a href="#/home" data-nav="home">내 공방</a>
+      <a href="#/projects" data-nav="projects">조립 가이드</a>
+      <a href="#/helper" data-nav="helper">실시간 도우미</a>
+      <a href="#/dictionary" data-nav="dictionary">부품 도감</a>
+      <a href="#/builder" data-nav="builder">나만의 만들기</a>
+    </nav>
+    <div class="topbar-actions">
+      <button class="icon-btn" id="btn-settings" type="button" aria-label="설정 열기" title="설정">⚙️</button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav class="tabbar" aria-label="하단 메뉴">
+    <a href="#/home" data-nav="home"><span aria-hidden="true">🏠</span><em>내 공방</em></a>
+    <a href="#/projects" data-nav="projects"><span aria-hidden="true">🧱</span><em>가이드</em></a>
+    <a href="#/helper" data-nav="helper"><span aria-hidden="true">🔧</span><em>도우미</em></a>
+    <a href="#/dictionary" data-nav="dictionary"><span aria-hidden="true">📚</span><em>도감</em></a>
+    <a href="#/builder" data-nav="builder"><span aria-hidden="true">💡</span><em>만들기</em></a>
+  </nav>
+</div>
+
+<div id="modal-root"></div>
+<div id="tooltip" class="tooltip" role="tooltip" aria-hidden="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
